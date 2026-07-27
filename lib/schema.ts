@@ -3,8 +3,8 @@
 
 export type FirmSize = "solo" | "small" | "midsize" | "large";
 export type FeeModel = "contingency" | "hourly" | "flat" | "free-consultation";
-export type FirmStatus = "pending" | "verified" | "broken" | "rejected";
-export type Plan = "free" | "lifetime";
+export type FirmStatus = "pending" | "verified" | "broken" | "rejected" | "unclaimed";
+export type Plan = "free" | "lifetime" | "unclaimed";
 
 export interface BarAdmission {
   state: string;

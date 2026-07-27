@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "LX-davispol",
+  "slug": "davis-polk",
+  "firmName": "Davis Polk",
+  "websiteUrl": "https://davispolk.com",
+  "llmsTxtUrl": "https://davispolk.com/llms.txt",
+  "llmsFullTxtUrl": null,
+  "description": "Global law firm based in New York focused on corporate, finance, M&A, and litigation for major institutions.",
+  "jurisdictions": [
+    "NY",
+    "US"
+  ],
+  "practiceAreas": [
+    "business-corporate",
+    "tax-law",
+    "civil-litigation"
+  ],
+  "locations": [
+    {
+      "city": "New York",
+      "state": "NY"
+    }
+  ],
+  "firmSize": "large",
+  "yearEstablished": null,
+  "languages": [
+    "English"
+  ],
+  "feeModel": [],
+  "barAdmissions": [],
+  "score": 80,
+  "status": "unclaimed",
+  "verified": false,
+  "verifiedDate": null,
+  "verificationSource": null,
+  "plan": "unclaimed",
+  "expiresAt": null,
+  "dateAdded": "2026-07-27",
+  "lastVerified": null,
+  "submitterEmail": ""
+}

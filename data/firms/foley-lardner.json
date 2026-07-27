@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "LX-foleylar",
+  "slug": "foley-lardner",
+  "firmName": "Foley & Lardner",
+  "websiteUrl": "https://foley.com",
+  "llmsTxtUrl": "https://foley.com/llms.txt",
+  "llmsFullTxtUrl": null,
+  "description": "National full-service law firm with strengths in health care, corporate, intellectual property, and labor & employment.",
+  "jurisdictions": [
+    "WI",
+    "IL",
+    "CA",
+    "US"
+  ],
+  "practiceAreas": [
+    "business-corporate",
+    "healthcare-law",
+    "intellectual-property",
+    "employment-labor"
+  ],
+  "locations": [
+    {
+      "city": "Milwaukee",
+      "state": "WI"
+    }
+  ],
+  "firmSize": "large",
+  "yearEstablished": null,
+  "languages": [
+    "English"
+  ],
+  "feeModel": [],
+  "barAdmissions": [],
+  "score": 80,
+  "status": "unclaimed",
+  "verified": false,
+  "verifiedDate": null,
+  "verificationSource": null,
+  "plan": "unclaimed",
+  "expiresAt": null,
+  "dateAdded": "2026-07-27",
+  "lastVerified": null,
+  "submitterEmail": ""
+}

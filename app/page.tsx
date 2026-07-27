@@ -265,13 +265,19 @@ export default function HomePage({ searchParams }: { searchParams: { area?: stri
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="h-3 w-3"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /><path d="M9 12l2 2 4-4" /></svg>
                     Bar-verified
                   </span>
+                ) : f.plan === "unclaimed" ? (
+                  <span className="inline-flex items-center gap-1 rounded-full bg-slate-100 px-2.5 py-0.5 text-[11px] font-medium text-slate-500">Unclaimed</span>
                 ) : (
                   <span className="inline-flex items-center gap-1 rounded-full bg-slate-100 px-2.5 py-0.5 text-[11px] font-medium text-slate-500"><span className="h-1.5 w-1.5 rounded-full bg-slate-400" />Pending</span>
                 )}
               </div>
               <div className="mt-3 flex items-center justify-between">
                 <PlanTag plan={f.plan} expiresAt={f.expiresAt} />
-                <Link href={"/firm/" + f.slug} className="text-xs font-medium text-brand-accent hover:underline">View profile &rarr;</Link>
+                {f.plan === "unclaimed" ? (
+                  <a href="#pricing" className="text-xs font-medium text-brand-accent hover:underline">Claim this listing &rarr;</a>
+                ) : (
+                  <Link href={"/firm/" + f.slug} className="text-xs font-medium text-brand-accent hover:underline">View profile &rarr;</Link>
+                )}
               </div>
             </div>
           ))}

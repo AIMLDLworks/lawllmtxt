@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "LX-bakerbot",
+  "slug": "baker-botts",
+  "firmName": "Baker Botts",
+  "websiteUrl": "https://bakerbotts.com",
+  "llmsTxtUrl": "https://bakerbotts.com/llms.txt",
+  "llmsFullTxtUrl": null,
+  "description": "International law firm headquartered in Houston, known for energy, corporate, intellectual property, and tax matters.",
+  "jurisdictions": [
+    "TX",
+    "NY",
+    "US"
+  ],
+  "practiceAreas": [
+    "business-corporate",
+    "intellectual-property",
+    "tax-law",
+    "environmental-law"
+  ],
+  "locations": [
+    {
+      "city": "Houston",
+      "state": "TX"
+    }
+  ],
+  "firmSize": "large",
+  "yearEstablished": null,
+  "languages": [
+    "English"
+  ],
+  "feeModel": [],
+  "barAdmissions": [],
+  "score": 55,
+  "status": "unclaimed",
+  "verified": false,
+  "verifiedDate": null,
+  "verificationSource": null,
+  "plan": "unclaimed",
+  "expiresAt": null,
+  "dateAdded": "2026-07-27",
+  "lastVerified": null,
+  "submitterEmail": ""
+}

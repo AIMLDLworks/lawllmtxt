@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "LX-wilmerha",
+  "slug": "wilmerhale",
+  "firmName": "WilmerHale",
+  "websiteUrl": "https://wilmerhale.com",
+  "llmsTxtUrl": "https://wilmerhale.com/llms.txt",
+  "llmsFullTxtUrl": "https://wilmerhale.com/llms-full.txt",
+  "description": "International firm known for litigation, regulatory, intellectual property, and corporate matters, with offices in Washington and Boston.",
+  "jurisdictions": [
+    "DC",
+    "MA",
+    "NY",
+    "US"
+  ],
+  "practiceAreas": [
+    "civil-litigation",
+    "intellectual-property",
+    "business-corporate"
+  ],
+  "locations": [
+    {
+      "city": "Washington",
+      "state": "DC"
+    }
+  ],
+  "firmSize": "large",
+  "yearEstablished": null,
+  "languages": [
+    "English"
+  ],
+  "feeModel": [],
+  "barAdmissions": [],
+  "score": 75,
+  "status": "unclaimed",
+  "verified": false,
+  "verifiedDate": null,
+  "verificationSource": null,
+  "plan": "unclaimed",
+  "expiresAt": null,
+  "dateAdded": "2026-07-27",
+  "lastVerified": null,
+  "submitterEmail": ""
+}

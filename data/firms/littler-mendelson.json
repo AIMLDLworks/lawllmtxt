@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "LX-littlerm",
+  "slug": "littler-mendelson",
+  "firmName": "Littler Mendelson",
+  "websiteUrl": "https://littler.com",
+  "llmsTxtUrl": "https://littler.com/llms.txt",
+  "llmsFullTxtUrl": null,
+  "description": "The largest U.S. law firm focused exclusively on labor and employment law, representing employers nationwide.",
+  "jurisdictions": [
+    "CA",
+    "NY",
+    "US"
+  ],
+  "practiceAreas": [
+    "employment-labor"
+  ],
+  "locations": [
+    {
+      "city": "San Francisco",
+      "state": "CA"
+    }
+  ],
+  "firmSize": "large",
+  "yearEstablished": null,
+  "languages": [
+    "English"
+  ],
+  "feeModel": [],
+  "barAdmissions": [],
+  "score": 75,
+  "status": "unclaimed",
+  "verified": false,
+  "verifiedDate": null,
+  "verificationSource": null,
+  "plan": "unclaimed",
+  "expiresAt": null,
+  "dateAdded": "2026-07-27",
+  "lastVerified": null,
+  "submitterEmail": ""
+}

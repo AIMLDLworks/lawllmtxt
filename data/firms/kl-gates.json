@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "LX-klgates",
+  "slug": "kl-gates",
+  "firmName": "K&L Gates",
+  "websiteUrl": "https://klgates.com",
+  "llmsTxtUrl": "https://klgates.com/llms.txt",
+  "llmsFullTxtUrl": null,
+  "description": "Global full-service law firm serving corporate, intellectual property, real estate, and regulatory clients across many offices.",
+  "jurisdictions": [
+    "PA",
+    "NY",
+    "DC",
+    "US"
+  ],
+  "practiceAreas": [
+    "business-corporate",
+    "intellectual-property",
+    "real-estate",
+    "employment-labor"
+  ],
+  "locations": [
+    {
+      "city": "Pittsburgh",
+      "state": "PA"
+    }
+  ],
+  "firmSize": "large",
+  "yearEstablished": null,
+  "languages": [
+    "English"
+  ],
+  "feeModel": [],
+  "barAdmissions": [],
+  "score": 80,
+  "status": "unclaimed",
+  "verified": false,
+  "verifiedDate": null,
+  "verificationSource": null,
+  "plan": "unclaimed",
+  "expiresAt": null,
+  "dateAdded": "2026-07-27",
+  "lastVerified": null,
+  "submitterEmail": ""
+}
